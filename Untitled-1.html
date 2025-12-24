@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bebenos Teka | Profile</title>
+    <style>
+        /* --- GLOBAL STYLES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #f8f9fa; /* Background requirement */
+            color: #2c3e50;
+        }
+
+        /* --- 1. HEADER SECTION --- */
+        header {
+            background-color: #1a1a2e;
+            color: white;
+            padding: 80px 20px;
+            text-align: center; /* Text-align requirement */
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            text-transform: uppercase; /* Text-transform requirement */
+            font-weight: 800; /* Font-weight requirement */
+            letter-spacing: 2px;
+        }
+
+        .title-tag {
+            display: inline-block; /* Display requirement */
+            margin-top: 10px;
+            font-size: 1.2rem;
+            color: #4cc9f0;
+            border-top: 1px solid #4cc9f0;
+            padding-top: 5px;
+        }
+
+        /* --- 2. PROFILE SECTION (Flexbox) --- */
+        .profile-section {
+            display: flex; /* Flexbox requirement */
+            flex-direction: row; /* Flex-direction requirement */
+            justify-content: center; /* Justify-content requirement */
+            align-items: center; /* Align-items requirement */
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+            gap: 40px;
+        }
+
+        .profile-img {
+            display: block; /* Display requirement */
+            width: 300px;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .bio-text {
+            flex: 1;
+            font-size: 1.1rem;
+        }
+
+        .bio-text h2 {
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        /* --- 3. SKILLS SECTION (Grid) --- */
+        .skills-container {
+            background-color: #e9ecef;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .skills-grid {
+            display: grid; /* Grid requirement */
+            grid-template-columns: repeat(5, 1fr); /* Grid columns requirement */
+            gap: 20px; /* Gap requirement */
+            max-width: 1000px;
+            margin: 30px auto 0;
+        }
+
+        .skill-item {
+            background-color: #4361ee;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            font-weight: bold;
+            text-align: center; /* Centered text requirement */
+        }
+
+        /* --- 4. CONTACT SECTION --- */
+        .contact-section {
+            padding: 60px 20px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact-section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input, textarea {
+            padding: 12px;
+            border: 1px solid #ced4da;
+            border-radius: 5px;
+            font-family: inherit;
+        }
+
+        button {
+            background-color: #1a1a2e;
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        /* --- 5. FOOTER --- */
+        footer {
+            background-color: #1a1a2e;
+            color: #adb5bd;
+            text-align: center;
+            padding: 40px;
+        }
